@@ -1,5 +1,4 @@
-# Acerca-de-mi
-Acerca de mi 
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:7C3AED&height=200&section=header&text=Italo%20Alfredo%20Carrera%20Perez&fontSize=35&fontColor=ffffff&animation=fadeIn" />
 
 # 👋 Hola, soy Italo Alfredo Carrera Pérez
