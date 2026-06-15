@@ -69,15 +69,7 @@ Sistema para el seguimiento de cosechas pendientes, cosechas facturadas y contro
 
 Dashboard desarrollado en Power BI integrando datos de SharePoint y Excel para la toma de decisiones.
 
----
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=IAPtato\&show_icons=true\&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IAPtato\&layout=compact\&theme=tokyonight)
-
----
 
 ## 📫 Contacto
 
